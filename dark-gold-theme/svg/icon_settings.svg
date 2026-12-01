@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+<defs>
+  <radialGradient id="ib" cx="50%" cy="35%" r="75%"><stop offset="0" stop-color="#1c160d"/><stop offset="1" stop-color="#040303"/></radialGradient>
+  <linearGradient id="gi" gradientUnits="userSpaceOnUse" x1="40" y1="40" x2="152" y2="152">
+    <stop offset="0" stop-color="#7a5c22"/><stop offset="0.38" stop-color="#f5dc8e"/><stop offset="0.68" stop-color="#c9a24c"/><stop offset="1" stop-color="#8a6a2a"/></linearGradient>
+  <linearGradient id="gi24" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="24" y2="24">
+    <stop offset="0" stop-color="#7a5c22"/><stop offset="0.38" stop-color="#f5dc8e"/><stop offset="0.68" stop-color="#c9a24c"/><stop offset="1" stop-color="#8a6a2a"/></linearGradient>
+  <linearGradient id="ig" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="192" y2="192">
+    <stop offset="0" stop-color="#7a5c22"/><stop offset="0.38" stop-color="#f5dc8e"/><stop offset="0.68" stop-color="#c9a24c"/><stop offset="1" stop-color="#8a6a2a"/></linearGradient>
+</defs>
+<rect x="6" y="6" width="180" height="180" rx="42" fill="url(#ib)" stroke="url(#ig)" stroke-width="2.6"/>
+<rect x="13" y="13" width="166" height="166" rx="35" fill="none" stroke="url(#ig)" stroke-width="1" opacity="0.6"/>
+<g fill="none" stroke="url(#gi)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><polygon points="99.53,60.17 109.35,51.98 117.68,55.43 118.84,68.17 123.83,73.16 136.57,74.32 140.02,82.65 131.83,92.47 131.83,99.53 140.02,109.35 136.57,117.68 123.83,118.84 118.84,123.83 117.68,136.57 109.35,140.02 99.53,131.83 92.47,131.83 82.65,140.02 74.32,136.57 73.16,123.83 68.17,118.84 55.43,117.68 51.98,109.35 60.17,99.53 60.17,92.47 51.98,82.65 55.43,74.32 68.17,73.16 73.16,68.17 74.32,55.43 82.65,51.98 92.47,60.17"/><circle cx="96" cy="96" r="15"/></g>
+</svg>
