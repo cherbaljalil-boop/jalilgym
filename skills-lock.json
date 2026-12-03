@@ -1,0 +1,53 @@
+{
+  "skills": {
+    "ad-campaign-analyzer": {
+      "commit": "248b8a4c2574212218cf6b219c9d8c6eca1eefca",
+      "computedHash": "7c7f30175ca2fe1e091343cad21f8ca5f2e4da02604da125f81d062b10782b3c",
+      "installMode": "copy",
+      "skillPath": "skills/ad-campaign-analyzer/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
+    "anti-ui-slop": {
+      "commit": "248b8a4c2574212218cf6b219c9d8c6eca1eefca",
+      "computedHash": "f73b0ed4a73238a0490ed147503ac259ec37675029517a5ecc4b38b5465a19b2",
+      "installMode": "copy",
+      "skillPath": "skills/anti-ui-slop/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
+    "baoyu-cover-image": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "e5808121a0484ad7c07ad5a61ed1bc3b5081ae0b55cee6f5a777840aa754e4d2",
+      "installMode": "copy",
+      "skillPath": "skills/baoyu-cover-image/SKILL.md",
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-image-gen": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "b80f9135cb85939d34599d0dfa28ee58c229cd3e7b61ccc6cc916856c9acb551",
+      "installMode": "copy",
+      "skillPath": "skills/baoyu-image-gen/SKILL.md",
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-infographic": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "06e741635ae2f5db7133b69eeea0af1583436e2be364e6e6afc8b20dc9f74ce4",
+      "installMode": "copy",
+      "skillPath": "skills/baoyu-infographic/SKILL.md",
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github"
+    },
+    "baoyu-xhs-images": {
+      "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "computedHash": "b066d173557ae62f90708c1898dd6c7e4a2b612e4dfbc91fae6d44b5dc3dd9ec",
+      "installMode": "copy",
+      "skillPath": "skills/baoyu-xhs-images/SKILL.md",
+      "source": "jimliu/baoyu-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
